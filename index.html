@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SweetZone Poslastičarnica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <nav>
+        <h1>SweetZone</h1>
+        <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="usluge.html">Poslastice</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <header>
+            <div class="overlay">
+                <h2>Uživaj u slatkim trenucima</h2>
+                <p>Najbolje torte, kolači i poslastice za svaku priliku.</p>
+                <button id="openForm">Prijavi se</button>
+            </div>
+        </header>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+
+            <span id="closeModal">&times;</span>
+
+            <h2>Porudžbina</h2>
+
+            <form>
+                <input type="text" placeholder="Ime i prezime" required>
+                <input type="email" placeholder="Email adresa" required>
+                <button type="submit">Pošalji</button>
+            </form>
+
+        </div>
+    </div>
+
+    <div id="sidebar" class="sidebar">
+
+        <span id="closeSidebar">&times;</span>
+
+        <h2>Porudžbina</h2>
+
+        <form>
+            <input type="text" placeholder="Ime i prezime" required>
+            <input type="email" placeholder="Email adresa" required>
+            <button type="submit">Pošalji</button>
+        </form>
+
+    </div>
+
+    
+    <footer>
+        <p>© 2026 SweetZone Poslastičarnica</p>
+    </footer>
+
+    <script>        
+        const openBtn = document.getElementById("openForm");
+        const sidebar = document.getElementById("sidebar");
+        const closeBtn = document.getElementById("closeSidebar");
+
+        
+        openBtn.onclick = function () {
+            sidebar.classList.add("active");
+        }
+
+        
+        closeBtn.onclick = function () {
+            sidebar.classList.remove("active");
+        }
+    </script>
+</body>
+
+</html>
